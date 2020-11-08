@@ -7,3 +7,9 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 1. sudo apt-get install php-curl
 * sudo apt install mysql-server mysql-client
 * sudo apt-get install php-gd
+
+
+
+PHP queries related to “PDOException: could not find driver”
+apt-get install php-mysql
+and restart apache 

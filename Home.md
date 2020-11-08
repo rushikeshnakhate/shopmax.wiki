@@ -6,3 +6,4 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-
 1. sudo apt-get install php-zip
 1. sudo apt-get install php-curl
 * sudo apt install mysql-server mysql-client
+* sudo apt-get install php-gd
